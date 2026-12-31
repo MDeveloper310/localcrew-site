@@ -1,13 +1,10 @@
 {
-  "version": "2.0.0",
-  "released_at": "2026-12-30",
+  "version": "2.0.1",
+  "released_at": "2026-12-31",
   "notes": [
-    "One-click RAM-aware setup with bundled FFmpeg",
-    "Tesla-inspired dark UI redesign and streaming responses",
-    "Pro Studio: Personalized Flip Finder (0-100 Deal Score, Digital Freebies, Coupon Stacker, One-Tap List It, Flip Tracker)",
-    "Pro Studio: Single-track big burned-in Video Captions & 9:16 Clip Cutter, Hook Lab, Call Prep Packets, Anti-Duplicate CRM",
-    "First-run Terms, Disclaimer & Privacy acceptance gate",
-    "Automatic daily updates with SHA-256 verification and automatic rollback"
+    "Flip Finder shows verified in-stock deals and links directly to retailers",
+    "Price Errors appear first, with local store availability near 94585",
+    "Show unverified toggle, off by default"
   ],
   "package_url": "",
   "sha256": "",
