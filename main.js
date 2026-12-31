@@ -6,13 +6,7 @@
     if (typeof value !== "string" || !value.trim()) return null;
     try {
       var url = new URL(value.trim());
-      if (url.protocol !== "https:") return null;
-      if (url.hostname === "lemonsqueezy.com" || url.hostname.endsWith(".lemonsqueezy.com")) {
-        if (url.pathname.indexOf("/checkout/") === 0 || url.pathname.indexOf("/buy/") === 0) {
-          url.searchParams.set("embed", "1");
-        }
-      }
-      return url.href;
+      return url.protocol === "https:" ? url.href : null;
     } catch (e) {
       return null;
     }
@@ -21,15 +15,17 @@
   var links = { basic: checkout(config.basic), pro: checkout(config.pro) };
   document.querySelectorAll("[data-checkout]").forEach(function (button) {
     var plan = button.getAttribute("data-checkout");
-    button.classList.remove("lemonsqueezy-button");
     button.href = waitlist;
     button.textContent = "Coming soon, join waitlist";
+    button.removeAttribute("target");
+    button.removeAttribute("rel");
 
     if (plan === "basic" || plan === "pro") {
       if (links[plan]) {
         button.href = links[plan];
         button.textContent = "Start free trial";
-        button.classList.add("lemonsqueezy-button");
+        button.target = "_blank";
+        button.rel = "noopener noreferrer";
       }
     } else if (links.basic || links.pro) {
       button.href = "#pricing";
