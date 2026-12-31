@@ -1,159 +1,132 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LocalCrew | Your Private AI Team for Mac and Windows</title>
-<meta name="description" content="LocalCrew is a private AI team that runs entirely on your Mac or Windows computer. No cloud AI, no AI provider subscription. Try it free for 7 days.">
-<meta name="theme-color" content="#090a0d">
-<link rel="canonical" href="https://mdeveloper310.github.io/localcrew-site/">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="LocalCrew">
-<meta property="og:title" content="LocalCrew | Your AI team. On your computer.">
-<meta property="og:description" content="A private AI crew for Mac and Windows. Your conversations and data stay on your machine.">
-<meta property="og:url" content="https://mdeveloper310.github.io/localcrew-site/">
-<meta property="og:image" content="https://mdeveloper310.github.io/localcrew-site/assets/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="LocalCrew desktop app showing a conversation with the Everyday Assistant">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="LocalCrew | Your AI team. On your computer.">
-<meta name="twitter:description" content="A private AI crew for Mac and Windows. Your conversations and data stay on your machine.">
-<meta name="twitter:image" content="https://mdeveloper310.github.io/localcrew-site/assets/og-image.jpg">
-<link rel="preload" as="image" href="assets/app-chat.webp" type="image/webp">
-<link rel="stylesheet" href="styles.css">
-<script src="config.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LocalCrew v2 - Private AI Content &amp; Sales Crew on Your Computer</title>
+  <meta name="description" content="Your private AI content and sales crew running 100% locally on Mac and Windows. Video captions, short clips, anti-duplicate CRM, call prep, and a personalized Flip Finder.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="header">
-  <div class="wrap nav">
-    <a class="brand" href="./" aria-label="LocalCrew home"><span class="logo" aria-hidden="true">LC</span><span>LocalCrew</span></a>
-    <nav class="nav-links" aria-label="Main"><a href="#how-it-works">How it works</a><a href="#privacy">Privacy</a><a href="#bots">Your crew</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-    <a class="btn small nav-cta" data-checkout="any" href="mailto:crenshawvisuals@gmail.com?subject=LocalCrew%20waitlist">Coming soon, join waitlist</a>
-  </div>
-</header>
-
-<main id="top">
-<section class="hero">
-  <div class="wrap center">
-    <p class="eyebrow pill"><span class="dot"></span>Private local AI for Mac and Windows</p>
-    <h1>Your AI team.<br><span>On your computer.</span></h1>
-    <p class="lead">Meet a team of AI assistants that works entirely on your own machine. Write, plan, organize, and create without sending your conversations to the cloud.</p>
-    <div class="actions"><a class="btn gold" data-checkout="any" href="mailto:crenshawvisuals@gmail.com?subject=LocalCrew%20waitlist">Coming soon, join waitlist</a><a class="btn ghost" href="#preview">See LocalCrew</a></div>
-    <p class="fine">7-day free trial on every plan. Cancel anytime.</p>
-    <figure class="window hero-window">
-      <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>LocalCrew</span></div>
-      <a href="assets/app-chat.webp" aria-label="Open full-size Everyday Assistant screenshot"><img src="assets/app-chat.webp" width="2160" height="1350" alt="LocalCrew app with its sidebar of six assistants and a daily planning conversation for demo user Alex" fetchpriority="high"></a>
-    </figure>
-  </div>
-</section>
-
-<div class="strip"><div class="wrap strip-grid">
-  <div><strong>100% local AI</strong><span>Responses are generated on your computer</span></div>
-  <div><strong>No cloud AI fees</strong><span>No subscription to separate AI providers</span></div>
-  <div><strong>Mac and Windows</strong><span>One private workspace for your desktop</span></div>
-</div></div>
-
-<section id="preview" class="section">
-  <div class="wrap">
-    <div class="section-head center"><p class="eyebrow">Inside LocalCrew</p><h2>One workspace.<br>Every assistant you need.</h2><p>Switch between specialists, pick up your conversations, and get to work. Shown here with a demo account.</p></div>
-    <div class="gallery">
-      <figure><div class="window"><img src="assets/app-content.webp" width="2160" height="1350" loading="lazy" alt="LocalCrew Content and Video Clips assistant writing travel video hooks"></div><figcaption><strong>Create with the right specialist</strong><span>Content &amp; Video Clips helping draft ideas for a weekend travel vlog.</span></figcaption></figure>
-      <figure><div class="window"><img src="assets/app-setup.webp" width="2160" height="1350" loading="lazy" alt="LocalCrew guided setup screen for choosing assistants and a local AI model"></div><figcaption><strong>Set it up your way</strong><span>Choose what you need help with and select your local AI model.</span></figcaption></figure>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><span class="logo">LC</span> LocalCrew <span class="badge">v2.0</span></a>
+      <nav class="nav-links">
+        <a href="#features">Pro Studio</a>
+        <a href="#demo">Real App</a>
+        <a href="#pricing">Pricing</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
     </div>
-  </div>
-</section>
+  </header>
 
-<section id="how-it-works" class="section bordered">
-  <div class="wrap">
-    <div class="section-head"><p class="eyebrow">How it works</p><h2>Three steps to your own AI crew.</h2></div>
-    <div class="grid-3 steps">
-      <article><span class="number">01</span><h3>Install the free tools</h3><p>Install Ollama, which runs AI on your computer, and Python. Both are free for Mac and Windows.</p></article>
-      <article><span class="number">02</span><h3>Add LocalCrew</h3><p>Start a 7-day trial, download LocalCrew for your computer, and run the installer. It downloads a local AI model if you don't have one.</p></article>
-      <article><span class="number">03</span><h3>Choose an assistant</h3><p>Finish the quick guided setup, open LocalCrew from your desktop, and start a conversation.</p></article>
-    </div>
-  </div>
-</section>
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Built for Creators, Resellers &amp; Small Local Businesses</div>
+        <h1>Your private AI content and sales crew running on your own computer.</h1>
+        <p class="lead">LocalCrew v2 runs locally on Mac and Windows with one-click RAM-aware setup, automatic updates, and real Pro tools: Flip Finder with 0-100 Deal Scores, big burned-in video captions, short-clip cutting, Call Prep packets, and an Anti-Duplicate CRM.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" data-checkout="pro" href="#pricing">Start 7-Day Pro Trial ($49/mo)</a>
+          <a class="btn btn-secondary" data-checkout="basic" href="#pricing">Get Basic ($19/mo)</a>
+        </div>
+        <p class="subnote">100% local data storage. No cloud chat logs. Auto-picks the smoothest local AI model for your computer's RAM.</p>
+      </div>
+    </section>
 
-<section id="privacy" class="section bordered">
-  <div class="wrap privacy-grid">
-    <div><p class="eyebrow">Private by design</p><h2>Your business.<br><span class="gold-text">Your computer.</span></h2><p class="body-lg">Personal notes, budgets, and work ideas deserve to stay yours. LocalCrew uses Ollama to generate AI responses locally, so your prompts don't need to go to a cloud AI service.</p><a class="text-link" href="privacy.html">Read our privacy policy <span aria-hidden="true">&rarr;</span></a></div>
-    <div class="privacy-list">
-      <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><h3>Your data stays with you</h3><p>Chats and settings are saved in your own user folder on your Mac or Windows PC.</p></div></article>
-      <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9m-3 3 3 3m-6 0 3 3"/></svg><div><h3>Protected optional logins</h3><p>Optional tool credentials are encrypted using macOS Keychain or Windows data protection.</p></div></article>
-      <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0m-11 3a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1"/><path d="m3 3 18 18"/></svg><div><h3>Works when you're offline</h3><p>Once installed and your model is downloaded, you can chat with your crew without an internet connection.</p></div></article>
-    </div>
-  </div>
-</section>
+    <section id="demo" class="section">
+      <div class="container">
+        <h2>Real Software. Zero Fluff.</h2>
+        <p class="section-sub">Actual unretouched screenshots from LocalCrew v2.0.0 running locally.</p>
+        <div class="demo-grid">
+          <figure class="demo-card">
+            <img src="assets/app-flip-finder.png" alt="LocalCrew v2 Flip Finder with 0-100 Deal Score, Why it is a flip, and One-Tap List It">
+            <figcaption><strong>Flip Finder &amp; Digital Deals:</strong> Personalized 0-100 Deal Scores with transparent math, instant local alerts, One-Tap "List It" for eBay/Mercari/FB Marketplace, Digital Freebies, Coupon Stacker, and a full Flip Tracker.</figcaption>
+          </figure>
+          <figure class="demo-card">
+            <img src="assets/app-legal-setup.png" alt="LocalCrew v2 dark minimal UI and first-run privacy and legal gate">
+            <figcaption><strong>Local-First Privacy &amp; Clean Dark UI:</strong> Transparent first-run privacy notice, hardware RAM check, streaming local AI responses, and background auto-updates with automatic rollback.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
 
-<section id="bots" class="section bordered">
-  <div class="wrap">
-    <div class="section-head center"><p class="eyebrow">Meet your crew</p><h2>A specialist for<br>every part of your day.</h2><p>Start with three everyday assistants in Basic. Unlock all six with Pro.</p></div>
-    <div class="grid-3">
-      <article class="bot"><div class="bot-top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4m8-4v4M3 10h18m-13 5 2 2 4-4"/></svg><span class="badge ">Basic</span></div><h3>Everyday Assistant</h3><p>Plan your day, draft messages, and turn rough notes into clear next steps.</p><div class="prompt">&ldquo;Help me plan my top priorities today.&rdquo;</div></article>
-      <article class="bot"><div class="bot-top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg><span class="badge ">Basic</span></div><h3>Research &amp; Notes</h3><p>Summarize your notes, compare options, and organize scattered ideas into structured briefs.</p><div class="prompt">&ldquo;Summarize my notes into key takeaways.&rdquo;</div></article>
-      <article class="bot"><div class="bot-top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h15a2 2 0 0 1 2 2v11H4a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h12"/><path d="M21 11h-5v4h5"/></svg><span class="badge ">Basic</span></div><h3>Personal Finances</h3><p>Build budgets, review expenses, and work through savings goals privately.</p><div class="prompt">&ldquo;Help me build a simple monthly budget.&rdquo;</div></article>
-      <article class="bot"><div class="bot-top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span class="badge pro">Pro</span></div><h3>Content &amp; Video Clips</h3><p>Write video hooks, scripts, and captions, and plan short clips from your longer content.</p><div class="prompt">&ldquo;Write 3 short hooks for my next video.&rdquo;</div></article>
-      <article class="bot"><div class="bot-top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H7l-5 2 2-6a8 8 0 1 1 17-4z"/><path d="M8 11h8M8 15h5"/></svg><span class="badge pro">Pro</span></div><h3>Outreach &amp; CRM</h3><p>Draft outreach messages, prepare proposals, and write thoughtful client follow-ups.</p><div class="prompt">&ldquo;Outline a simple service proposal.&rdquo;</div></article>
-      <article class="bot"><div class="bot-top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span class="badge pro">Pro</span></div><h3>Price &amp; Thrift Scanner</h3><p>Calculate resale margins after fees and shipping, evaluate finds, and draft clean listings.</p><div class="prompt">&ldquo;Calculate my profit on this resale item.&rdquo;</div></article>
-    </div>
-  </div>
-</section>
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Everything Inside LocalCrew v2</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Personalized Flip Finder</h3>
+            <p>Set your ZIP code, budget, favorite categories, and min profit. Auto-scans public clearance, price errors, LEGO, Pokemon TCG, sneakers, collectibles, meal kits, event onsales, and digital freebies on a schedule.</p>
+          </div>
+          <div class="card">
+            <h3>0-100 Deal Score &amp; One-Tap "List It"</h3>
+            <p>Every resale deal shows its 0-100 score math, public source, and a one-line "Why it's a flip" summary. Generate tailored eBay, Mercari, and Facebook Marketplace listings in one click and track profit in your local Flip Tracker.</p>
+          </div>
+          <div class="card">
+            <h3>Video Studio: Big Captions &amp; Clips</h3>
+            <p>Bundled FFmpeg strips existing subtitle tracks so you never get double subtitles, burns bold CapCut-style captions, and cuts long videos into 9:16 vertical short clips in the background.</p>
+          </div>
+          <div class="card">
+            <h3>Hook Lab &amp; Call Prep Packets</h3>
+            <p>Generate 6 distinct TikTok/Reels/Shorts hook angles per topic, and build full prospect Call Prep Packets with public website notes, discovery questions, call scripts, and objection handlers.</p>
+          </div>
+          <div class="card">
+            <h3>Anti-Duplicate Local CRM</h3>
+            <p>Normalizes business names, social handles, emails, phones, and domains to hard-block adding duplicate leads or messaging the same prospect twice before they reply. Export CSV anytime.</p>
+          </div>
+          <div class="card">
+            <h3>One-Click Setup &amp; Auto-Updates</h3>
+            <p>Auto-detects your RAM to pick qwen2.5:7b (16 GB+), qwen2.5:3b (8 to 15 GB), or qwen2.5:1.5b (under 8 GB). Checks for updates daily, verifies SHA-256 checksums, applies on restart, and rolls back automatically if anything breaks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="pricing" class="section bordered">
-  <div class="wrap">
-    <div class="section-head center"><p class="eyebrow">Simple pricing</p><h2>Choose your crew.</h2><p>Try either plan free for 7 days. Your LocalCrew subscription covers the app.<br class="desktop-only"> There are no additional AI provider subscriptions.</p></div>
-    <div class="pricing">
-      <article class="plan">
-        <div class="plan-head"><h3>Basic</h3><span>7-day free trial</span></div>
-        <p>Everyday help for your personal life and work.</p>
-        <div class="price">$19<span>/month</span></div>
-        <a class="btn ghost full" data-checkout="basic" href="mailto:crenshawvisuals@gmail.com?subject=LocalCrew%20waitlist">Coming soon, join waitlist</a>
-        <ul><li><strong>3 AI assistants</strong></li><li>Everyday Assistant</li><li>Research &amp; Notes</li><li>Personal Finances</li><li>Mac and Windows</li><li>Local, private AI that works offline</li></ul>
-      </article>
-      <article class="plan featured">
-        <div class="plan-head"><h3>Pro</h3><span class="gold-text">The complete crew</span></div>
-        <p>More specialists for content, clients, and reselling.</p>
-        <div class="price">$49<span>/month</span></div>
-        <a class="btn gold full" data-checkout="pro" href="mailto:crenshawvisuals@gmail.com?subject=LocalCrew%20waitlist">Coming soon, join waitlist</a>
-        <ul><li><strong>All 6 AI assistants</strong></li><li>Everything in Basic</li><li>Content &amp; Video Clips</li><li>Outreach &amp; CRM</li><li>Price &amp; Thrift Scanner</li><li>7-day free trial, cancel anytime</li></ul>
-      </article>
-    </div>
-    <p class="fine center pricing-note">After the trial, your plan renews monthly at the price shown unless you cancel before the trial ends.<br><span id="checkout-note">Checkout is not open yet. Join the waitlist and send the email to hear when it opens.</span></p>
-  </div>
-</section>
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2>Simple Monthly Pricing</h2>
+        <p class="section-sub">Every install starts with a full 7-day Pro trial on your own machine. Cancel anytime.</p>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="plan-name">Basic</div>
+            <div class="price">$19<span>/mo</span></div>
+            <ul>
+              <li>Daily Crew, Research &amp; Briefs, and Business Finances bots</li>
+              <li>Streaming local AI chat (zero cloud chat logs)</li>
+              <li>One-click RAM-aware Mac &amp; Windows setup</li>
+              <li>Automatic verified updates with rollback</li>
+            </ul>
+            <a class="btn btn-secondary full" data-checkout="basic" href="#">Get Basic</a>
+          </div>
+          <div class="price-card featured">
+            <div class="plan-name">Pro <span class="badge">Most Popular</span></div>
+            <div class="price">$49<span>/mo</span></div>
+            <ul>
+              <li>Everything in Basic, plus all 6 specialist AI crews</li>
+              <li>Flip Finder (0-100 scores, alerts, List It, tracker, digital freebies, coupon stacker)</li>
+              <li>Video Studio (big single-track burned-in captions &amp; 9:16 clip cutter)</li>
+              <li>Hook Lab, Call Prep Packets, and Anti-Duplicate CRM</li>
+            </ul>
+            <a class="btn btn-primary full" data-checkout="pro" href="#">Get Pro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<section id="faq" class="section bordered">
-  <div class="wrap faq-grid">
-    <div class="section-head"><p class="eyebrow">FAQ</p><h2>Good to know.</h2><p>Still have a question? Email <a class="gold-text" href="mailto:crenshawvisuals@gmail.com">crenshawvisuals@gmail.com</a>.</p></div>
-    <div class="faqs">
-      <details open><summary>What do I need to install?</summary><p>LocalCrew requires <a href="https://ollama.com/download">Ollama</a> and <a href="https://www.python.org/downloads/">Python</a>, both free. On Windows, check "Add Python to PATH" when installing Python. If you don't already have an AI model, LocalCrew's first setup downloads one of about 4.7 GB, which needs an internet connection and free disk space.</p></details>
-      <details><summary>Does LocalCrew work offline?</summary><p>Yes. After setup and the initial model download, conversations with your local AI assistants work without internet. You need internet for installation, downloads, updates, subscription and license checks, and any optional online tools you choose to connect.</p></details>
-      <details><summary>Does it run on Mac and Windows?</summary><p>Yes. LocalCrew is a desktop app for macOS and Windows. Both plans include the same choice of platform. Response speed depends on your computer's hardware.</p></details>
-      <details><summary>How does the free trial work?</summary><p>Basic and Pro both start with a 7-day free trial. When the trial ends, your subscription begins billing monthly: $19 for Basic or $49 for Pro. Cancel before the end of the trial to avoid being charged.</p></details>
-      <details><summary>Can I cancel anytime?</summary><p>Yes. You can cancel your monthly subscription anytime through the Polar customer portal linked in your purchase receipt. Canceling stops future renewals. Your existing chats remain saved on your computer.</p></details>
-      <details><summary>Are there extra AI fees?</summary><p>No. LocalCrew runs on Ollama, which is free, and generates responses on your computer. You only pay for your LocalCrew subscription, plus any applicable taxes.</p></details>
-      <details><summary>Should I check the AI's answers?</summary><p>Yes. AI can make mistakes. Review its responses before relying on them, especially for financial, legal, or other important decisions.</p></details>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 LocalCrew. Software provided AS IS. Contact: <a href="mailto:crenshawvisuals@gmail.com">crenshawvisuals@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="terms.html">Terms of Use &amp; Disclaimer</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="closing"><div class="wrap center"><p class="eyebrow">LocalCrew</p><h2>Put your own AI team to work.</h2><p>Private by design. Ready on your Mac or Windows computer.</p><div class="actions"><a class="btn gold" data-checkout="any" href="mailto:crenshawvisuals@gmail.com?subject=LocalCrew%20waitlist">Coming soon, join waitlist</a></div></div></section>
-</main>
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-main">
-      <div><a class="brand" href="./"><span class="logo" aria-hidden="true">LC</span><span>LocalCrew</span></a><p>Private AI. Right on your computer.</p></div>
-      <div><span class="footer-label">Questions or support</span><a href="mailto:crenshawvisuals@gmail.com">crenshawvisuals@gmail.com</a></div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 LocalCrew. A product of Crenshaw Visuals.</span>
-      <nav aria-label="Legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
-    </div>
-  </div>
-</footer>
-<script src="main.js" defer></script>
+  </footer>
+  <script src="config.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
